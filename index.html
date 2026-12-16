@@ -1,0 +1,624 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JCD — Creative Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND GLOW -->
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+
+        <a href="#" class="logo">JCD<span>.</span></a>
+
+        <div class="nav-links">
+
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#works">Projects</a>
+
+            <a href="#" class="contact-btn"
+                onclick="openSocials(); return false;">
+                Let's Talk ↗
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="hero-label">
+                <span class="status-dot"></span>
+                STUDENT • CREATIVE • EDITOR
+            </div>
+
+            <h1>
+                Think <span class="gradient-text">creatively.</span><br>
+                Code passionately.<br>
+                Innovate endlessly.
+            </h1>
+
+            <p class="hero-description">
+                Exploring creativity through editing, design,
+                technology, and the things that inspire me.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#works" class="primary-btn">
+                    Explore my projects ↗
+                </a>
+
+                <a href="#about" class="secondary-btn">
+                    Discover me
+                </a>
+
+            </div>
+
+            <div class="hero-bottom">
+                <span>BASED IN THE PHILIPPINES</span>
+                <span>SCROLL TO EXPLORE ↓</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT ME -->
+    <section class="section" id="about">
+
+        <div class="section-label">01 / ABOUT ME</div>
+
+        <div class="about-content">
+
+            <div class="profile-container">
+
+                <div class="profile-photo">
+                    <img src="/images/e3ff5468-f76c-486a-8649-86cb476a587d.jpg "
+
+                </div>
+
+                <span class="profile-caption">
+                    A LITTLE INTRODUCTION ABOUT ME
+                </span>
+
+            </div>
+
+            <div class="profile-information">
+
+                <span class="profile-tag">PERSONAL PROFILE</span>
+
+                <h2>
+                    Hello, I'm<br>
+                    <span class="gradient-text">
+                        Japith Clint Divinagracia
+                    </span>
+                </h2>
+
+                <div class="personal-details">
+
+                    <div class="detail-item">
+                        <span>NICKNAME</span>
+                        <h3>You can call me " CLINT "</h3>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>BIRTHDAY</span>
+                        <h3>DECEMBER 16, 2006</h3>
+                    </div>
+
+                    <div class="detail-item">
+                        <span>LOCATION</span>
+                        <h3>Philippines</h3>
+                    </div>
+
+                </div>
+
+                <div class="personal-motto">
+
+                    <span>MY PERSONAL MOTTO</span>
+
+                    <h3>
+                        "Don't wait for the perfect moment,
+                        take the moment and make it perfect"
+                    </h3>
+
+                </div>
+
+                <p class="profile-description">
+                    Hello Everyone! You can call me Clint and I loved
+                    to edit and enjoy my time efficiently.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section class="section" id="skills">
+
+        <div class="section-label">02 / MY SKILLS</div>
+
+        <h2 class="section-heading">
+            What I'm <span class="muted">capable of.</span>
+        </h2>
+
+        <p class="section-description">
+            A collection of skills and tools I use to
+            express my creativity and develop my knowledge.
+        </p>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <span class="card-number">01</span>
+                <div class="skill-icon">◈</div>
+                <h3>Video Editing</h3>
+                <p>
+                    Creating engaging videos through
+                    transitions, effects, timing, and storytelling.
+                </p>
+                <span class="skill-tag">CAPCUT / ALIGHT MOTION</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="card-number">02</span>
+                <div class="skill-icon">✳</div>
+                <h3>Visual Design</h3>
+                <p>
+                    Exploring layouts, color combinations,
+                    typography, and digital aesthetics.
+                </p>
+                <span class="skill-tag">CREATIVE DESIGN</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="card-number">03</span>
+                <div class="skill-icon">⌘</div>
+                <h3>Web Development</h3>
+                <p>
+                    Building and styling websites using
+                    fundamental web technologies.
+                </p>
+                <span class="skill-tag">HTML / CSS / JAVASCRIPT</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="card-number">04</span>
+                <div class="skill-icon">↗</div>
+                <h3>TeamWork</h3>
+                <p>
+                    Communicate Efficiently, Provide Suggestions,
+                    Hearing Suggestions!
+                </p>
+                <span class="skill-tag">TEAMWORKS</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section class="section projects-section" id="works">
+
+        <div class="section-label">03 / MY PROJECTS</div>
+
+        <h2 class="section-heading">
+            My <span class="muted">project folders.</span>
+        </h2>
+
+        <p class="section-description">
+            Explore my academic activities, projects,
+            and creative works throughout my learning journey.
+        </p>
+
+
+        <!-- IT24A -->
+        <button class="folder-card" type="button"
+            onclick="toggleFolder('it24a', this)"
+            aria-expanded="false" aria-controls="it24a">
+
+            <div class="folder-icon">📁</div>
+
+            <div class="folder-info">
+                <h3>IT24A</h3>
+                <p>Academic Projects & Activities</p>
+                <span>VIEW PROJECTS ↗</span>
+            </div>
+
+            <div class="folder-arrow">+</div>
+
+        </button>
+
+        <div class="folder-content" id="it24a">
+
+            <div class="folder-heading">
+                <div>
+                    <span class="project-category">FOLDER / IT24A</span>
+                    <h3>My IT24A Projects</h3>
+                </div>
+                <span class="file-count">04 FILES</span>
+            </div>
+
+            <a href="campus-map.json" target="_blank"
+                rel="noopener noreferrer" class="file-card">
+                <div class="file-icon">🌐</div>
+                <div class="file-info">
+                    <h4>Campus Map</h4>
+                    <p>Interactive campus map project</p>
+                </div>
+                <span class="file-type">JSON ↗</span>
+            </a>
+
+            <a href="todolist.html" target="_blank"
+                rel="noopener noreferrer" class="file-card">
+                <div class="file-icon">☑️</div>
+                <div class="file-info">
+                    <h4>To-Do List</h4>
+                    <p>Task management web application</p>
+                </div>
+                <span class="file-type">HTML ↗</span>
+            </a>
+
+            <a href="weather-app.html" target="_blank"
+                rel="noopener noreferrer" class="file-card">
+                <div class="file-icon">🌤️</div>
+                <div class="file-info">
+                    <h4>Weather App</h4>
+                    <p>Weather application project</p>
+                </div>
+                <span class="file-type">HTML ↗</span>
+            </a>
+
+            <a href="weather-forecast.html" target="_blank"
+                rel="noopener noreferrer" class="file-card">
+                <div class="file-icon">⛅</div>
+                <div class="file-info">
+                    <h4>Weather Forecast</h4>
+                    <p>Weather forecast web project</p>
+                </div>
+                <span class="file-type">HTML ↗</span>
+            </a>
+
+        </div>
+
+
+        <!-- IT21A -->
+        <button class="folder-card" type="button"
+            onclick="toggleFolder('it21a', this)"
+            aria-expanded="false" aria-controls="it21a">
+
+            <div class="folder-icon">📁</div>
+
+            <div class="folder-info">
+                <h3>IT21A</h3>
+                <p>Academic Projects & Activities</p>
+                <span>VIEW PROJECTS ↗</span>
+            </div>
+
+            <div class="folder-arrow">+</div>
+
+        </button>
+
+        <div class="folder-content" id="it21a">
+
+            <div class="folder-heading">
+                <div>
+                    <span class="project-category">FOLDER / IT21A</span>
+                    <h3>My IT21A Projects</h3>
+                </div>
+                <span class="file-count">02 ITEMS</span>
+            </div>
+
+            <div class="file-card">
+                <div class="file-icon">📁</div>
+                <div class="file-info">
+                    <h4>divinagracialT21A</h4>
+                    <p>Repository folder</p>
+                </div>
+                <span class="file-type">FOLDER</span>
+            </div>
+
+            <div class="file-card">
+                <div class="file-icon">📄</div>
+                <div class="file-info">
+                    <h4>.gitignore</h4>
+                    <p>Git ignore configuration file</p>
+                </div>
+                <span class="file-type">FILE</span>
+            </div>
+
+        </div>
+
+
+        <!-- IT20A -->
+        <button class="folder-card" type="button"
+            onclick="toggleFolder('it20a', this)"
+            aria-expanded="false" aria-controls="it20a">
+
+            <div class="folder-icon">📁</div>
+
+            <div class="folder-info">
+                <h3>IT20A</h3>
+                <p>Academic Projects & Activities</p>
+                <span>VIEW PROJECTS ↗</span>
+            </div>
+
+            <div class="folder-arrow">+</div>
+
+        </button>
+
+        <div class="folder-content" id="it20a">
+
+            <div class="folder-heading">
+                <div>
+                    <span class="project-category">FOLDER / IT20A</span>
+                    <h3>My IT20A Projects</h3>
+                </div>
+                <span class="file-count">03 ITEMS</span>
+            </div>
+
+            <div class="file-card">
+                <div class="file-icon">📁</div>
+                <div class="file-info">
+                    <h4>MAYANTAO</h4>
+                    <p>Project folder</p>
+                </div>
+                <span class="file-type">FOLDER</span>
+            </div>
+
+            <div class="file-card">
+                <div class="file-icon">📁</div>
+                <div class="file-info">
+                    <h4>divinagracialT20A</h4>
+                    <p>Project folder</p>
+                </div>
+                <span class="file-type">FOLDER</span>
+            </div>
+
+            <div class="file-card">
+                <div class="file-icon">📄</div>
+                <div class="file-info">
+                    <h4>.gitignore</h4>
+                    <p>Git ignore configuration file</p>
+                </div>
+                <span class="file-type">FILE</span>
+            </div>
+
+        </div>
+
+
+        <!-- EVENT DRIVEN PROGRAMMING -->
+        <button class="folder-card" type="button"
+            onclick="toggleFolder('eventDriven', this)"
+            aria-expanded="false" aria-controls="eventDriven">
+
+            <div class="folder-icon">📁</div>
+
+            <div class="folder-info">
+                <h3>Event Driven Programming</h3>
+                <p>Web Development Project & Activities</p>
+                <span>VIEW PROJECTS ↗</span>
+            </div>
+
+            <div class="folder-arrow">+</div>
+
+        </button>
+
+        <div class="folder-content" id="eventDriven">
+
+            <div class="folder-heading">
+                <div>
+                    <span class="project-category">
+                        FOLDER / EVENT DRIVEN PROGRAMMING
+                    </span>
+                    <h3>My Event Driven Programming Project</h3>
+                </div>
+                <span class="file-count">08 ITEMS</span>
+            </div>
+
+            <div class="file-card">
+                <div class="file-icon">📁</div>
+                <div class="file-info">
+                    <h4>resources</h4>
+                    <p>Project resources folder</p>
+                </div>
+                <span class="file-type">FOLDER</span>
+            </div>
+
+            <a href="event-driven-programming/about.html"
+                target="_blank" rel="noopener noreferrer" class="file-card">
+                <div class="file-icon">📄</div>
+                <div class="file-info">
+                    <h4>about.html</h4>
+                    <p>About page</p>
+                </div>
+                <span class="file-type">HTML ↗</span>
+            </a>
+
+            <a href="event-driven-programming/index.html"
+                target="_blank" rel="noopener noreferrer" class="file-card">
+                <div class="file-icon">📄</div>
+                <div class="file-info">
+                    <h4>index.html</h4>
+                    <p>Main project page</p>
+                </div>
+                <span class="file-type">HTML ↗</span>
+            </a>
+
+            <a href="event-driven-programming/order.html"
+                target="_blank" rel="noopener noreferrer" class="file-card">
+                <div class="file-icon">📄</div>
+                <div class="file-info">
+                    <h4>order.html</h4>
+                    <p>Order page</p>
+                </div>
+                <span class="file-type">HTML ↗</span>
+            </a>
+
+            <a href="event-driven-programming/products.html"
+                target="_blank" rel="noopener noreferrer" class="file-card">
+                <div class="file-icon">📄</div>
+                <div class="file-info">
+                    <h4>products.html</h4>
+                    <p>Products page</p>
+                </div>
+                <span class="file-type">HTML ↗</span>
+            </a>
+
+            <a href="event-driven-programming/style.css"
+                target="_blank" rel="noopener noreferrer" class="file-card">
+                <div class="file-icon">🎨</div>
+                <div class="file-info">
+                    <h4>style.css</h4>
+                    <p>Main stylesheet</p>
+                </div>
+                <span class="file-type">CSS ↗</span>
+            </a>
+
+            <a href="event-driven-programming/surprise.css"
+                target="_blank" rel="noopener noreferrer" class="file-card">
+                <div class="file-icon">🎨</div>
+                <div class="file-info">
+                    <h4>surprise.css</h4>
+                    <p>Additional surprise styling</p>
+                </div>
+                <span class="file-type">CSS ↗</span>
+            </a>
+
+            <a href="event-driven-programming/surprise.js"
+                target="_blank" rel="noopener noreferrer" class="file-card">
+                <div class="file-icon">⚡</div>
+                <div class="file-info">
+                    <h4>surprise.js</h4>
+                    <p>JavaScript interactions</p>
+                </div>
+                <span class="file-type">JS ↗</span>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="contact">
+
+        <div class="section-label">04 / CONTACT</div>
+
+        <h2>
+            Have an idea?<br>
+            <span class="gradient-text">
+                Let's make it happen.
+            </span>
+        </h2>
+
+        <p>
+            I'm always open to learning, creating,
+            and exploring something new.
+        </p>
+
+        <a href="#" class="primary-btn"
+            onclick="openSocials(); return false;">
+            Get in touch ↗
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <span>© 2026 JCD</span>
+
+        <span>MADE WITH CREATIVITY & CURIOSITY.</span>
+
+        <a href="#">BACK TO TOP ↑</a>
+
+    </footer>
+
+
+    <!-- SOCIAL MEDIA POPUP -->
+    <div class="social-popup" id="socialPopup">
+
+        <div class="social-popup-content">
+
+            <button class="close-popup"
+                onclick="closeSocials()"
+                aria-label="Close popup">
+                &times;
+            </button>
+
+            <span class="section-label">LET'S CONNECT</span>
+
+            <h2>Find Me On</h2>
+
+            <p>
+                Feel free to connect with me through my social media accounts.
+            </p>
+
+            <div class="social-links">
+
+                <a href="https://www.tiktok.com/@lyricsmotion1.0"
+                    target="_blank" rel="noopener noreferrer" class="social-item">
+                    <span class="social-icon">♪</span>
+                    <span>TikTok</span>
+                    <span class="social-arrow">↗</span>
+                </a>
+
+                <a href="https://www.instagram.com/clintttzy_"
+                    target="_blank" rel="noopener noreferrer" class="social-item">
+                    <span class="social-icon">◎</span>
+                    <span>Instagram</span>
+                    <span class="social-arrow">↗</span>
+                </a>
+
+                <a href="https://www.facebook.com/share/1FfHtzp4V5/"
+                    target="_blank" rel="noopener noreferrer" class="social-item">
+                    <span class="social-icon">f</span>
+                    <span>Facebook</span>
+                    <span class="social-arrow">↗</span>
+                </a>
+
+                <a href="https://github.com/JapithDivinagracia"
+                    target="_blank" rel="noopener noreferrer" class="social-item">
+                    <span class="social-icon">◉</span>
+                    <span>GITHUB</span>
+                    <span class="social-arrow">↗</span>
+                </a>
+
+            </div>
+
+            <p class="social-footer">
+                Thank you for visiting my portfolio!
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
